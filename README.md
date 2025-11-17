@@ -50,3 +50,13 @@ curl -Method POST -Uri "http://localhost:8000/log" `
   -Headers @{"Content-Type"="application/json"} `
   -Body '{"log":"Erro ao conectar ao banco de dados","timestamp":"2024-01-15T10:30:00","source":"database_service"}'
 ```
+
+## Expected Output
+'''
+{
+  "status": "received",
+  "log": "Erro ao conectar ao banco de dados",
+  "source": "database_service",
+  "timestamp": "2024-01-15T10:30:00"
+}
+'''
